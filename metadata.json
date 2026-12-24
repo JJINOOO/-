@@ -1,0 +1,6 @@
+{
+  "name": "한해누수설비",
+  "description": "정밀 누수탐지, 하수구 막힘, 노후 배관 교체 및 위생설비 전문 시공과 사진 기반 온라인 견적 시스템을 제공하는 한해누수설비 공식 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
